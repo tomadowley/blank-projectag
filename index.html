@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>NOOM - a DOOM-style engine</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="game-container">
+  <canvas id="screen" width="640" height="400"></canvas>
+
+  <div id="menu" class="overlay">
+    <h1>NOOM</h1>
+    <p class="subtitle">a from-scratch DOOM-style engine</p>
+    <button id="start-btn">START</button>
+    <div class="controls-help">
+      <div><b>WASD</b> move &nbsp; <b>Mouse</b> look &nbsp; <b>Click / Ctrl</b> fire</div>
+      <div><b>1-6</b> weapons &nbsp; <b>Space</b> use/open &nbsp; <b>Shift</b> run &nbsp; <b>Tab</b> map</div>
+      <div><b>Esc</b> pause</div>
+    </div>
+  </div>
+
+  <div id="pause" class="overlay hidden">
+    <h1>PAUSED</h1>
+    <button id="resume-btn">RESUME</button>
+    <button id="restart-btn">RESTART LEVEL</button>
+  </div>
+
+  <div id="gameover" class="overlay hidden">
+    <h1 class="dead">YOU DIED</h1>
+    <button id="respawn-btn">RESTART LEVEL</button>
+  </div>
+
+  <div id="victory" class="overlay hidden">
+    <h1 class="win">LEVEL COMPLETE</h1>
+    <div id="victory-stats"></div>
+    <button id="next-btn">CONTINUE</button>
+  </div>
+
+  <div id="message-log"></div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
